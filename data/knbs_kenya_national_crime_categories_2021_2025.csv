@@ -1,0 +1,86 @@
+﻿country,year,category,incidents,provisional,source_table,source_url
+Kenya,2021,Homicide,3281,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2022,Homicide,3056,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2023,Homicide,3031,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2024,Homicide,3015,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2025,Homicide,2711,Yes,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2021,Offences against morality,8182,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2022,Offences against morality,7166,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2023,Offences against morality,7655,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2024,Offences against morality,7523,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2025,Offences against morality,6995,Yes,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2021,Other offences against persons,22365,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2022,Other offences against persons,22573,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2023,Other offences against persons,25471,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2024,Other offences against persons,24972,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2025,Other offences against persons,24470,Yes,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2021,Robbery,2456,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2022,Robbery,3125,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2023,Robbery,3988,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2024,Robbery,3642,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2025,Robbery,3261,Yes,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2021,Breakings,4973,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2022,Breakings,6114,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2023,Breakings,6886,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2024,Breakings,5734,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2025,Breakings,5074,Yes,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2021,Theft of stock,1964,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2022,Theft of stock,2679,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2023,Theft of stock,2860,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2024,Theft of stock,2442,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2025,Theft of stock,2389,Yes,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2021,Stealing,11762,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2022,Stealing,14718,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2023,Stealing,18534,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2024,Stealing,17560,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2025,Stealing,16430,Yes,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2021,Theft by servant,1798,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2022,Theft by servant,1690,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2023,Theft by servant,1907,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2024,Theft by servant,1568,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2025,Theft by servant,1429,Yes,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2021,Theft of vehicles and other thefts,1278,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2022,Theft of vehicles and other thefts,1459,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2023,Theft of vehicles and other thefts,1687,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2024,Theft of vehicles and other thefts,1383,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2025,Theft of vehicles and other thefts,1282,Yes,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2021,Dangerous drugs,5743,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2022,Dangerous drugs,6526,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2023,Dangerous drugs,9338,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2024,Dangerous drugs,8231,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2025,Dangerous drugs,6907,Yes,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2021,Traffic offences,123,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2022,Traffic offences,158,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2023,Traffic offences,173,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2024,Traffic offences,72,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2025,Traffic offences,109,Yes,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2021,Criminal damage,4627,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2022,Criminal damage,4426,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2023,Criminal damage,5078,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2024,Criminal damage,5120,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2025,Criminal damage,4919,Yes,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2021,Economic crimes,4004,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2022,Economic crimes,4367,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2023,Economic crimes,4970,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2024,Economic crimes,4610,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2025,Economic crimes,4350,Yes,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2021,Corruption,96,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2022,Corruption,95,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2023,Corruption,116,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2024,Corruption,104,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2025,Corruption,83,Yes,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2021,Offences involving police officers,75,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2022,Offences involving police officers,77,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2023,Offences involving police officers,180,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2024,Offences involving police officers,246,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2025,Offences involving police officers,216,Yes,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2021,Offences involving tourists,31,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2022,Offences involving tourists,26,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2023,Offences involving tourists,68,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2024,Offences involving tourists,39,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2025,Offences involving tourists,33,Yes,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2021,Other penal code offences,8514,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2022,Other penal code offences,9828,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2023,Other penal code offences,12900,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2024,Other penal code offences,14959,No,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+Kenya,2025,Other penal code offences,15380,Yes,Economic Survey 2026 Table 17.1,https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
